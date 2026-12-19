@@ -148,4 +148,5 @@ while len(source) > ps:
     ps += 1
 
 result.append((tokens.EOF, "", line, ps - line_start + 1))
-print(result)
+if __name__ == "__main__":
+    print(result)
